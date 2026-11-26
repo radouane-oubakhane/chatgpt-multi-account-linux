@@ -1,0 +1,12 @@
+# Never commit account data, credentials, or local environment files.
+.chatgpt-account2/
+.codex/
+.config/
+.cache/
+.env
+.env.*
+*.log
+*.deb
+*.zip
+__pycache__/
+.DS_Store
